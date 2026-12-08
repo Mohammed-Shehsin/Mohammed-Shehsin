@@ -1,123 +1,26 @@
-# 👋 Hi, I'm Mohammed Shehsin Thamarachalil Abdulresak
+# Mohammed Shehsin Thamarachalil Abdulresak
 
 **Robotics & Automation Engineer**  
-B.Sc. Automatic Control & Robotics — Poznań University of Technology (2026)
+B.Sc. Automatic Control & Robotics · Poznań University of Technology · 2022–2026
 
-I build real robotic systems — from mechanical design and embedded control to ROS 2 simulation and industrial PLC integration.  
-My focus is manipulators, motion control pipelines, and robot–PLC communication architectures.
+I work on robotic manipulators, motion control, and robot–PLC communication, from mechanical design and embedded control to ROS 2 simulation and industrial automation. I’m interested in robotics, embedded systems, and automation engineering roles across Europe.
 
----
+[Email](mailto:mohammedshehsin654@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mohammed-shehsin-ta-621b50203/) · [GitHub](https://github.com/Mohammed-Shehsin)
 
-# 🚀 Featured Robotics & Automation Projects
+## Featured projects
 
-## 🏭 Storage-Type Cartesian Pick-and-Place Robot (Diploma Project)
-Industrial-style Cartesian manipulator for automated storage and handling.
+- **[Cartesian pick-and-place robot](https://github.com/Mohammed-Shehsin/Cartesian_Robot_3D_Model)** — Three-axis storage and handling robot for a model production line. The diploma project repository includes the Fusion 360 assembly and drawings, KiCad schematic, Siemens TIA Portal project, and STM32 firmware. Developed with Azeez Oladipupo Akinlade and Tadiwos Andargie, supervised by Prof. Stefan Brock.
+- **[Servo-driven robotic manipulator](https://github.com/Mohammed-Shehsin/Manipulator)** — An Arduino pick-and-place prototype with four potentiometer controls and an [ESP32 Wi-Fi variant](https://github.com/Mohammed-Shehsin/Manipulator/tree/main/MANUPUTATOR_TEST_WIFI_UPDATE) with five independent servo channels, including the gripper.
+- **[ROS 2 head-tracking gimbal](https://github.com/Mohammed-Shehsin/ros2-head-tracker-gimbal)** — ROS 2 Xacro models for a pan-and-tilt gimbal and a launch file for viewing it in RViz.
+- **[Dual-hand gesture servo control](https://github.com/Mohammed-Shehsin/dual-hand-gesture-servo-wifi-control)** — Python camera tracking with OpenCV and MediaPipe maps two pinch gestures to servo positions. The ESP32 sketch receives the commands over Wi-Fi via UDP.
+- **[Smart parking](https://github.com/Mohammed-Shehsin/smart-parking)** — Computer vision project for parking occupancy and automatic license plate recognition using YOLOv8 and OCR.
+- **[Four-wheel robot simulation](https://github.com/Mohammed-Shehsin/Four-Wheel-Bot-ROS2)** — Xacro robot model and launch files for Gazebo simulation and RViz visualization.
+- **[Bottle Water-Level Monitor](https://github.com/Mohammed-Shehsin/Bottle-Water-Monitor)** — Browser dashboard with a completed [water-level simulation](https://mohammed-shehsin.github.io/Bottle-Water-Monitor/) hosted on GitHub Pages. The first ESP32 and HC-SR04 hardware test over USB Serial is pending.
+- **[Sensor Frame Validator](https://github.com/Mohammed-Shehsin/sensor-frame-validator)** — Python parser for temperature and humidity text frames, with a pytest suite and successful [GitHub Actions test runs](https://github.com/Mohammed-Shehsin/sensor-frame-validator/actions/workflows/tests.yml).
 
-- Mechanical design in Fusion 360 (3-axis gantry)
-- STM32 embedded motion control
-- Siemens S7-1200 PLC integration via **Modbus TCP**
-- Production-line architecture concept
+## Technical domains
 
-🔗 https://github.com/Mohammed-Shehsin/Cartesian_Robot_3D_Model  
-
----
-
-## 🤖 Modular 6-DOF Robotic Manipulator Platform
-Servo-based manipulator developed as an evolving control platform.
-
-- Versioned development: serial → potentiometer → ESP32 web control
-- Real-time joint control and calibration framework
-- External power architecture for servo stability
-- Planned: encoders + PID + inverse kinematics
-
-🔗 https://github.com/Mohammed-Shehsin/Manipulator  
-
----
-
-## 📡 ROS 2 → ESP32 Head-Tracking Gimbal (Simulation → Hardware)
-End-to-end robotics pipeline from ROS simulation to physical actuation.
-
-- URDF/XACRO robot model + RViz visualization
-- ROS 2 joint state streaming via UDP
-- ESP32 servo control (yaw/pitch)
-- OpenCV + MediaPipe perception control
-
-🔗 https://github.com/Mohammed-Shehsin/ros2-head-tracker-gimbal  
-
----
-
-## 🖐️ Gesture-Based Robot Control Pipelines
-Human motion mapped into real-time robotic actuation.
-
-- Dual-hand servo control
-- Pinch-to-angle continuous mapping
-- Signal smoothing & control bounds
-- Embedded integration (Arduino / ESP32)
-
-🔗 https://github.com/Mohammed-Shehsin/dual-hand-gesture-servo-wifi-control  
-
----
-
-## 🚗 Smart Parking — Edge AI (Occupancy + ANPR)
-Edge perception system for smart-city parking analytics.
-
-- YOLOv8 license-plate detection
-- OCR (Tesseract / EasyOCR)
-- Parking occupancy detection
-- CSV structured event logging
-
-🔗 https://github.com/Mohammed-Shehsin/smart-parking  
-
----
-
-## 🧭 ROS 2 Robot Simulation (Mobile & Manipulator)
-ROS 2 modeling, TF validation, and simulation workflows.
-
-- Mobile robot simulation (Gazebo + RViz)
-- Camera-based teleoperation
-- ROS control integration concepts
-
-🔗 https://github.com/Mohammed-Shehsin/Four-Wheel-Bot-ROS2  
-
----
-
-# 🧰 Technical Domains
-
-**Robotics:**  
-ROS 2, URDF/XACRO, Gazebo, RViz, kinematics, motion control  
-
-**Embedded & Control:**  
-STM32, ESP32, PWM, PID, UART/SPI/I2C, FreeRTOS  
-
-**Industrial Automation:**  
-Siemens S7-1200, TIA Portal, Modbus TCP/RTU  
-
-**Computer Vision & AI:**  
-OpenCV, MediaPipe, YOLOv8, OCR  
-
-**Mechanical & Tools:**  
-Fusion 360, KiCad, oscilloscope, logic analyzer  
-
-**Programming:**  
-C/C++, Python, MATLAB  
-
----
-
-
-# 🎓 Education
-
-**B.Sc. Automatic Control & Robotics**  
-Poznań University of Technology  
-2022–2026  
-
----
-
-# 📫 Contact
-
-📧 mohammedshehsin654@gmail.com  
-💼 https://www.linkedin.com/in/mohammed-shehsin-ta-621b50203/  
-🐙 https://github.com/Mohammed-Shehsin  
-
----
-
-⭐ I’m open to robotics, embedded, and automation engineering roles across Europe.
+- **Robotics** — ROS 2, URDF/Xacro, Gazebo, RViz, kinematics, motion control
+- **Embedded and industrial control** — STM32, ESP32, PWM, PID, UART/SPI/I²C, FreeRTOS, Siemens S7-1200, TIA Portal, Modbus TCP/RTU
+- **Computer vision** — OpenCV, MediaPipe, YOLOv8, OCR
+- **Design and programming** — Fusion 360, KiCad, oscilloscopes, logic analyzers, C/C++, Python, MATLAB
